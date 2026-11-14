@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4ecdc">
+<title>The Other Shore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="tema-papel">
+
+<!-- PORTADA -->
+<section id="portada" class="pantalla activa">
+  <div class="portada-interior">
+    <p class="portada-ciudades">Boston <span>·</span> Roma</p>
+    <h1 id="titulo-libro">The Other Shore</h1>
+    <p class="portada-sub" id="subtitulo-libro"></p>
+    <div class="adorno">❦</div>
+    <p class="portada-autor" id="autor-libro"></p>
+    <div class="portada-botones">
+      <span id="aviso-nuevo" class="aviso-nuevo" hidden>Capítulo nuevo</span>
+      <button id="btn-leer" class="btn-principal" disabled>Cargando…</button>
+      <button id="btn-indice-portada" class="btn-secundario" disabled>Índice</button>
+    </div>
+    <p class="portada-info" id="portada-info"></p>
+  </div>
+</section>
+
+<!-- ÍNDICE -->
+<section id="indice" class="pantalla">
+  <header class="barra">
+    <button class="btn-icono" id="btn-cerrar-indice" aria-label="Volver">←</button>
+    <span class="barra-titulo">Índice</span>
+    <span class="btn-icono"></span>
+  </header>
+  <ol id="lista-capitulos"></ol>
+</section>
+
+<!-- LECTOR -->
+<section id="lector" class="pantalla">
+  <header class="barra barra-lector" id="barra-arriba">
+    <button class="btn-icono" id="btn-a-portada" aria-label="Portada">⌂</button>
+    <button class="barra-titulo" id="btn-indice-lector"></button>
+    <button class="btn-icono" id="btn-ajustes" aria-label="Ajustes de lectura">Aa</button>
+  </header>
+
+  <div id="marco">
+    <div id="tira"></div>
+  </div>
+
+  <footer class="pie" id="pie">
+    <span id="pie-cap"></span>
+    <span id="pie-pag"></span>
+  </footer>
+
+  <div id="panel-ajustes" class="panel" hidden>
+    <div class="fila">
+      <span>Tamaño</span>
+      <div class="grupo">
+        <button id="letra-menos" aria-label="Letra más pequeña">A−</button>
+        <button id="letra-mas" aria-label="Letra más grande">A+</button>
+      </div>
+    </div>
+    <div class="fila">
+      <span>Fondo</span>
+      <div class="grupo temas">
+        <button data-tema="papel" class="t-papel" aria-label="Papel"></button>
+        <button data-tema="sepia" class="t-sepia" aria-label="Sepia"></button>
+        <button data-tema="noche" class="t-noche" aria-label="Noche"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="cortina"></div>
+
+<script src="lector.js"></script>
+</body>
+</html>
