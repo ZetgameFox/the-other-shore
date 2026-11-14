@@ -20,7 +20,7 @@ const TAMANOS = [14, 15, 16, 17, 18, 19, 20, 22, 24];
 const TEMAS = { papel: '#f4ecdc', sepia: '#e6d5b8', noche: '#141312' };
 
 let caps = [];                 // capítulos publicados
-let ajustes = cargar('ajustes', { letra: 17, tema: 'papel' });
+let ajustes = cargar('ajustes', { letra: 16, tema: 'papel' });
 let idx = 0, pag = 0, total = 1, ancho = 0;
 
 /* ---------- Leer y convertir los capítulos ---------- */
@@ -232,8 +232,8 @@ function anterior() {
 const lector = $('#lector');
 let toque = null;
 
-function menusAbiertos() { return lector.classList.contains('mostrar-menus') || !$('#panel-ajustes').hidden; }
-function cerrarMenus() { lector.classList.remove('mostrar-menus'); $('#panel-ajustes').hidden = true; }
+function menusAbiertos() { return !$('#panel-ajustes').hidden; }
+function cerrarMenus() { $('#panel-ajustes').hidden = true; }
 
 marco.addEventListener('pointerdown', (e) => {
   if (e.button > 0) return;
@@ -265,8 +265,7 @@ function soltar(e) {
   if (menusAbiertos()) { cerrarMenus(); return; }
   const x = t.x - marco.getBoundingClientRect().left;
   if (x < ancho * 0.3) anterior();
-  else if (x > ancho * 0.7) siguiente();
-  else lector.classList.add('mostrar-menus');
+  else siguiente();
 }
 marco.addEventListener('pointerup', soltar);
 marco.addEventListener('pointercancel', soltar);
@@ -294,7 +293,7 @@ function aplicarTema() {
 }
 function cambiarLetra(paso) {
   const i = TAMANOS.indexOf(ajustes.letra);
-  const ni = Math.max(0, Math.min(TAMANOS.length - 1, (i < 0 ? 3 : i) + paso));
+  const ni = Math.max(0, Math.min(TAMANOS.length - 1, (i < 0 ? 2 : i) + paso));
   ajustes.letra = TAMANOS[ni]; guardar('ajustes', ajustes);
   abrir(idx, { frac: total > 1 ? pag / (total - 1) : 0 });
 }
