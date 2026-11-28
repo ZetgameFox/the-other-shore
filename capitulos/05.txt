@@ -190,6 +190,8 @@ A los diez minutos lo cogí y se la mandé.
 
 La respuesta llegó en menos de un minuto.
 
+[juego]
+
 **Él:** *bien*
 
 **Él:** *ahora sí vas a poder darle a algo*
@@ -205,6 +207,8 @@ La respuesta llegó en menos de un minuto.
 **Yo:** *1 es más que 0*
 
 Tardó un poco.
+
+[juego]
 
 **Él:** *eso es verdad*
 
@@ -252,11 +256,15 @@ Papá levantó la vista del cuaderno. Tiene una forma de mirar que es igual que 
 
 Por la tarde, en mi cuarto, me llegó un mensaje sin que yo escribiera primero.
 
+[juego]
+
 **Él:** *estás conectada? te puedo ayudar con la siguiente zona*
 
 **Él:** *la Biblioteca Sumergida. es difícil*
 
 Me senté tan rápido que tiré el bote de lápices.
+
+[juego]
 
 **Yo:** *SÍ*
 
@@ -278,6 +286,8 @@ Y no había nadie. Ni un jugador, ni un compañero, ni un nombre en la lista. So
 
 Me quedé mirando el horizonte tanto rato que me escribió.
 
+[juego]
+
 **Él:** *estás bien?*
 
 **Yo:** *sí*
@@ -293,6 +303,8 @@ Me quedé mirando el horizonte tanto rato que me escribió.
 **Yo:** *el tuyo está todo abierto. lo ves todo*
 
 No contestó enseguida. Su personaje se giró un poco, hacia donde yo miraba.
+
+[juego]
 
 **Él:** *nunca me paro a mirarlo*
 
@@ -310,15 +322,21 @@ Luego fuimos a la biblioteca, y morí cuatro veces, y él ninguna, y me salvó e
 
 Al final, sentados al lado de una estantería medio hundida en el agua, con la música bajita, escribí:
 
+[juego]
+
 **Yo:** *puedo preguntar tu nombre? tu nombre de verdad*
 
 **Yo:** *no tienes que decirlo*
 
 Vi los tres puntitos aparecer. Desaparecer. Aparecer otra vez.
 
+[juego]
+
 **Él:** *Owen*
 
 Owen. Lo dije en voz baja, para ver cómo sonaba. Sonaba suave, como algo que se dice con la boca medio cerrada.
+
+[juego]
 
 **Yo:** *yo soy Giulia*
 

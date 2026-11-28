@@ -136,6 +136,8 @@ Le mandé la invitación y apareció a mi lado en la orilla del lago de Myrren, 
 
 Se quedó quieta mirando el lago.
 
+[juego]
+
 **Giulia:** *aquí es donde vienes?*
 
 **Yo:** *sí*
@@ -146,6 +148,8 @@ Se quedó quieta mirando el lago.
 
 Lo escribí y me pareció demasiado. Pensé en borrarlo, pero ya lo había leído; los dos puntitos de "visto" estaban ahí.
 
+[juego]
+
 **Giulia:** *ah*
 
 **Giulia:** *entonces el pez del otro día...*
@@ -153,6 +157,8 @@ Lo escribí y me pareció demasiado. Pensé en borrarlo, pero ya lo había leíd
 **Giulia:** *el emoji. cuando te dije mi nombre*
 
 Me quedé con las manos encima del teclado. No lo había pensado al mandarlo. O sí, pero no de esa forma.
+
+[juego]
 
 **Yo:** *no sabía qué poner*
 
@@ -168,6 +174,8 @@ Me quedé con las manos encima del teclado. No lo había pensado al mandarlo. O 
 
 No contesté. Le enseñé a sacar la caña del inventario, a lanzarla con el botón derecho y a esperar a que el corcho se hundiera. La primera vez lanzó tan fuerte que el sedal se enganchó en un árbol de la otra orilla. La segunda, sacó una bota.
 
+[juego]
+
 **Giulia:** *UNA BOTA*
 
 **Giulia:** *esto es lo mejor del juego*
@@ -179,6 +187,8 @@ No contesté. Le enseñé a sacar la caña del inventario, a lanzarla con el bot
 **Giulia:** *qué decepción*
 
 Después de un rato dejó de escribir tanto. Nos quedamos los dos sentados en la orilla, con las cañas en el agua, y solo se oía la música, el agua y, a veces, el ruido del corcho. Yo estaba en mi salón, con la luz de la tarde entrando gris, y ella en su cuarto, a las nueve y pico de la noche, y era la primera vez que estaba con alguien en ese lago.
+
+[juego]
 
 **Giulia:** *puedo preguntarte algo que no es del juego?*
 
@@ -208,6 +218,8 @@ Después de un rato dejó de escribir tanto. Nos quedamos los dos sentados en la
 
 Me quedé mirando esa palabra. *Por ahora.* Supuse que era una broma y no contesté a eso.
 
+[juego]
+
 **Yo:** *y tú?*
 
 **Giulia:** *hija única. vivo con mi madre. mis padres están separados desde hace seis años*
@@ -228,15 +240,21 @@ El corcho se hundió. No tiré de la caña.
 
 Escribí *mi madre vive en Worcester, con Emma*. Lo mandé. Luego me quedé un rato con el cursor parpadeando.
 
+[juego]
+
 **Yo:** *mi padre no está*
 
 No puse nada más. Ella tampoco preguntó. Vi los tres puntitos aparecer y desaparecer dos veces.
+
+[juego]
 
 **Giulia:** *vale*
 
 **Giulia:** *sacaste algo? tu corcho se ha hundido*
 
 Miré la pantalla. El pez se había escapado hacía rato.
+
+[juego]
 
 **Yo:** *se ha ido*
 
@@ -246,6 +264,8 @@ Pensé que me iba a preguntar más, como hace la gente cuando encuentra una puer
 
 A las once de su noche se tuvo que ir porque su madre le había dicho que, si la veía otra vez con ojeras, le quitaba el ordenador.
 
+[juego]
+
 **Giulia:** *gracias por enseñarme tu sitio*
 
 **Giulia:** *prometo no traer a nadie*
@@ -253,6 +273,8 @@ A las once de su noche se tuvo que ir porque su madre le había dicho que, si la
 **Yo:** *no tengo a nadie a quien traer*
 
 Lo mandé antes de pensarlo. Me arrepentí al momento. Era el tipo de frase que la gente no sabe cómo contestar.
+
+[juego]
 
 **Giulia:** *ahora sí*
 
