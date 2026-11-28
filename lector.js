@@ -17,7 +17,7 @@ const cargar = (k, def) => { try { const v = localStorage.getItem('tos-' + k); r
 const pad = (n) => String(n).padStart(2, '0');
 
 const TAMANOS = [14, 15, 16, 17, 18, 19, 20, 22, 24];
-const TEMAS = { papel: '#f4ecdc', sepia: '#e6d5b8', noche: '#141312' };
+const TEMAS = { papel: '#f4ecdc', sepia: '#e6d5b8', lavanda: '#e8dff2', noche: '#141312', morado: '#130f1c' };
 
 let caps = [];                 // capítulos publicados
 let ajustes = cargar('ajustes', { letra: 16, tema: 'papel' });
