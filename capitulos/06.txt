@@ -1,0 +1,265 @@
+## Capítulo 6
+
+*Boston, 16:05 · Roma, 22:05*
+
+La biblioteca de Ingeniería a las cuatro de la tarde está llena de gente que no habla. Por eso me gusta.
+
+Me senté en la mesa del fondo, la que está junto a la ventana que da al patio, y abrí el portátil. Tenía que terminar el proyecto de Sistemas Operativos: un planificador de procesos que había que programar en C y que el profesor había descrito como "un ejercicio sencillo", lo cual en su idioma significaba que la mitad de la clase iba a suspender. Era en parejas. Me tocó con un chico que no ha venido a ninguna de las tres reuniones y que contesta los correos con "ok". Para ser justos, yo también contesto así. Pero yo voy a las reuniones. Lo estoy haciendo solo, y en el fondo me gusta: un planificador de procesos es como un buen jefe de un juego, todo tiene su turno y su lógica, y cuando por fin funciona da una satisfacción que no se parece a nada.
+
+En la mesa de al lado, dos chicas estudiaban con unos cascos compartidos, uno cada una, y de vez en cuando se reían sin hacer ruido de algo que veían en la pantalla. Las miré un segundo y volví al código.
+
+A las cinco y media me vibró el móvil encima de la mesa. Lo miré sin pensarlo.
+
+**Giulia:** *he aprobado!!!!! ICONOGRAFÍA!!!*
+
+**Giulia:** *un 26!!!* *con una pregunta que no me sabía y me inventé*
+
+**Giulia:** *creo que la profesora se rio cuando la corrigió*
+
+Le contesté por debajo de la mesa.
+
+**Yo:** *te dije que la suerte del juego no hacía nada*
+
+**Yo:** *esto lo has hecho tú*
+
+**Giulia:** *jajaja bueno, un poco la suerte también*
+
+**Giulia:** *estoy celebrando con helado en la cama*
+
+**Giulia:** *ya son las doce aquí. tú estás en la biblioteca?*
+
+**Yo:** *sí. solo*
+
+**Giulia:** *no estás solo. estoy yo 🙂*
+
+Me quedé mirando la frase. Luego miré la biblioteca: las mesas llenas, la gente con los cascos, las dos chicas de al lado recogiendo sus cosas. Nadie me miraba.
+
+Le mandé un emoji de un pez.
+
+Ella contestó con tres.
+
+Volví al código. Pero el resto de la tarde, cada vez que levantaba la vista de la pantalla, me encontraba sonriendo, y no sabía cuánto tiempo llevaba haciéndolo.
+
+---
+
+*Boston, 21:30 · Roma, 03:30*
+
+Emma me llamó por videollamada mientras recogía la cena. Nunca hace videollamadas, porque dice que la cámara de su móvil le hace la nariz enorme, así que lo cogí pensando que había pasado algo.
+
+—¿Qué pasa?
+
+—Nada. Quería verte la cara.
+
+—¿Por qué?
+
+—Porque mamá dice que el domingo por teléfono sonabas raro.
+
+—No sonaba raro.
+
+—Sonabas... no sé. —Entrecerró los ojos, acercándose a la pantalla—. Contento.
+
+—Emma.
+
+—En serio. Le dijiste que ibas a hacer pasta y luego le dijiste que habías hecho pasta. Tú nunca haces pasta.
+
+—Esta semana sí.
+
+—¿Por qué?
+
+—Porque tenía hambre.
+
+Me miró un rato más, como hace mamá cuando sabe que le estás mintiendo y espera a que lo confieses tú solo. Emma tiene diecisiete años y lo hace mejor que ella.
+
+—Tienes ojeras.
+
+—Siempre tengo ojeras.
+
+—Tienes más.
+
+—Duermo menos.
+
+—¿Por qué?
+
+Pensé en decirle la verdad. No había nada malo en ella. Pero en cuanto la dijera, sería algo real, y Emma se lo contaría a mamá, y mamá me preguntaría con ese cuidado que le pone a todo lo mío, y yo no sabría qué contestar porque ni yo sabía qué era.
+
+—Por un proyecto de clase.
+
+—Ajá. —Se echó para atrás en su cama. Detrás tenía el póster de siempre, uno de una banda que yo no conozco—. Bueno. Tú sabrás.
+
+—Sí.
+
+—¿Vienes el miércoles?
+
+—Vengo el miércoles.
+
+—Mamá ya ha descongelado el pavo. El de nueve kilos.
+
+—Faltan dos semanas.
+
+—Lo sé. Está loca. —Sonrió—. Me alegro de que suenes contento, aunque no me lo quieras contar.
+
+Colgó antes de que pudiera contestar. Me quedé con el trapo de cocina en la mano, mirando la pantalla negra.
+
+---
+
+*Boston, 15:10 · Roma, 21:10*
+
+El sábado, Giulia me escribió a media tarde, que para ella ya era de noche.
+
+**Giulia:** *qué haces?*
+
+**Yo:** *nada*
+
+**Giulia:** *nada nada?*
+
+**Yo:** *iba a pescar*
+
+**Giulia:** *pescar??? en Boston hay río?*
+
+**Yo:** *en el juego*
+
+**Giulia:** *se puede pescar en el juego?????*
+
+**Giulia:** *cuántas horas llevo jugando y no lo sé*
+
+**Yo:** *112*
+
+**Giulia:** *cómo sabes eso*
+
+**Yo:** *lo vi en tu perfil el primer día*
+
+**Giulia:** *jajaja ok stalker*
+
+**Giulia:** *enséñame a pescar*
+
+Le mandé la invitación y apareció a mi lado en la orilla del lago de Myrren, con su estoque nuevo a la espalda y una capucha verde que había conseguido el día anterior y que, según ella, le quedaba "muy de exploradora". Era de noche en mi mundo, como siempre que juego, y la niebla flotaba a ras del agua, y los farolillos de la orilla temblaban.
+
+Se quedó quieta mirando el lago.
+
+**Giulia:** *aquí es donde vienes?*
+
+**Yo:** *sí*
+
+**Giulia:** *cuando?*
+
+**Yo:** *cuando no tengo ganas de nada*
+
+Lo escribí y me pareció demasiado. Pensé en borrarlo, pero ya lo había leído; los dos puntitos de "visto" estaban ahí.
+
+**Giulia:** *ah*
+
+**Giulia:** *entonces el pez del otro día...*
+
+**Giulia:** *el emoji. cuando te dije mi nombre*
+
+Me quedé con las manos encima del teclado. No lo había pensado al mandarlo. O sí, pero no de esa forma.
+
+**Yo:** *no sabía qué poner*
+
+**Yo:** *y es lo que hago cuando no sé qué hacer*
+
+**Giulia:** *Owen*
+
+**Giulia:** *eso es muy bonito*
+
+**Yo:** *es un emoji de un pez*
+
+**Giulia:** *es un emoji de un pez muy bonito*
+
+No contesté. Le enseñé a sacar la caña del inventario, a lanzarla con el botón derecho y a esperar a que el corcho se hundiera. La primera vez lanzó tan fuerte que el sedal se enganchó en un árbol de la otra orilla. La segunda, sacó una bota.
+
+**Giulia:** *UNA BOTA*
+
+**Giulia:** *esto es lo mejor del juego*
+
+**Giulia:** *me la voy a poner*
+
+**Yo:** *no se puede*
+
+**Giulia:** *qué decepción*
+
+Después de un rato dejó de escribir tanto. Nos quedamos los dos sentados en la orilla, con las cañas en el agua, y solo se oía la música, el agua y, a veces, el ruido del corcho. Yo estaba en mi salón, con la luz de la tarde entrando gris, y ella en su cuarto, a las nueve y pico de la noche, y era la primera vez que estaba con alguien en ese lago.
+
+**Giulia:** *puedo preguntarte algo que no es del juego?*
+
+**Yo:** *vale*
+
+**Giulia:** *tienes hermanos?*
+
+**Yo:** *una hermana. Emma. tiene 17*
+
+**Giulia:** *y os lleváis bien?*
+
+**Yo:** *ella me controla. dice que como mal*
+
+**Giulia:** *comes mal?*
+
+**Yo:** *a veces ceno cereales*
+
+**Giulia:** *OWEN*
+
+**Giulia:** *eso es un crimen en Italia*
+
+**Giulia:** *te pueden deportar*
+
+**Yo:** *no vivo en Italia*
+
+**Giulia:** *por ahora*
+
+Me quedé mirando esa palabra. *Por ahora.* Supuse que era una broma y no contesté a eso.
+
+**Yo:** *y tú?*
+
+**Giulia:** *hija única. vivo con mi madre. mis padres están separados desde hace seis años*
+
+**Giulia:** *con mi padre como los domingos. el domingo pasado le enseñé tu armadura*
+
+**Yo:** *mi armadura?*
+
+**Giulia:** *el dibujo!! le gustó la capa*
+
+**Yo:** *qué le dijiste*
+
+**Giulia:** *que es de un chico que me ayudó con un nivel*
+
+**Giulia:** *y tus padres?*
+
+El corcho se hundió. No tiré de la caña.
+
+Escribí *mi madre vive en Worcester, con Emma*. Lo mandé. Luego me quedé un rato con el cursor parpadeando.
+
+**Yo:** *mi padre no está*
+
+No puse nada más. Ella tampoco preguntó. Vi los tres puntitos aparecer y desaparecer dos veces.
+
+**Giulia:** *vale*
+
+**Giulia:** *sacaste algo? tu corcho se ha hundido*
+
+Miré la pantalla. El pez se había escapado hacía rato.
+
+**Yo:** *se ha ido*
+
+**Giulia:** *bueno, mejor. así vuelve otro día*
+
+Pensé que me iba a preguntar más, como hace la gente cuando encuentra una puerta cerrada, que empuja para ver qué hay detrás. No lo hizo. Lanzó su caña otra vez y sacó otra bota, y escribió *TENGO UNA PAREJA DE BOTAS*, y yo me reí en voz alta, solo en mi salón, por primera vez en no sé cuánto tiempo.
+
+A las once de su noche se tuvo que ir porque su madre le había dicho que, si la veía otra vez con ojeras, le quitaba el ordenador.
+
+**Giulia:** *gracias por enseñarme tu sitio*
+
+**Giulia:** *prometo no traer a nadie*
+
+**Yo:** *no tengo a nadie a quien traer*
+
+Lo mandé antes de pensarlo. Me arrepentí al momento. Era el tipo de frase que la gente no sabe cómo contestar.
+
+**Giulia:** *ahora sí*
+
+**Giulia:** *me tienes a mí*
+
+**Giulia:** *y a mis botas*
+
+Se desconectó. Su personaje desapareció de la orilla con la luz azul, y el lago se quedó como siempre, con la niebla quieta y los farolillos.
+
+Me quedé mirando el sitio donde había estado sentada. Luego lancé la caña, y esta vez, cuando el corcho se hundió, sí tiré.
