@@ -33,31 +33,102 @@ function enLinea(s) {
     .replace(/\*(.+?)\*/g, '<em>$1</em>');
 }
 
+const NARRADORES = /^(Owen|Giulia)$/;
+const ES_LUGAR = /\d{1,2}:\d{2}/;
+
+// Boston (frío), Roma (cálido) o de viaje, según quién narra o dónde empieza el capítulo
+function calcularPov(narrador, lugares) {
+  if (narrador === 'Owen') return 'boston';
+  if (narrador === 'Giulia') return 'roma';
+  const sitio = (lugares[0] || '').split('·')[0];
+  if (/Boston|Worcester/i.test(sitio)) return 'boston';
+  if (/Roma|Fiumicino|Polignano|Bari|Italia/i.test(sitio)) return 'roma';
+  return 'viaje';
+}
+
+function quitarCursiva(t) {
+  return /^\*[^*].*\*$/.test(t) ? t.slice(1, -1) : t;
+}
+
+function htmlChat(grupo, conCabecera) {
+  if (grupo.tipo === 'juego') {
+    return '<div class="chat juego">'
+      + (conCabecera ? '<div class="juego-cab"><span>◆</span> The Other Shore · mensajes</div>' : '')
+      + grupo.msgs.map(m => `<div class="linea"><span class="quien${m.quien === 'Yo' ? ' propio' : ''}">${escapar(m.quien)}:</span> ${enLinea(quitarCursiva(m.texto))}</div>`).join('')
+      + '</div>';
+  }
+  let anterior = null;
+  return '<div class="chat movil">' + grupo.msgs.map(m => {
+    const propio = m.quien === 'Yo';
+    const nombre = !propio && m.quien !== anterior ? `<span class="quien">${escapar(m.quien)}</span>` : '';
+    anterior = m.quien;
+    return `<div class="burbuja ${propio ? 'propia' : 'ajena'}${nombre ? ' con-nombre' : ''}">${nombre}${enLinea(quitarCursiva(m.texto))}</div>`;
+  }).join('') + '</div>';
+}
+
 function interpretar(texto, numero) {
   const bloques = texto.replace(/\r/g, '').split(/\n\s*\n/).map(b => b.trim().replace(/\n/g, ' ')).filter(Boolean);
-  let parte = null, titulo = 'Capítulo ' + numero, lugar = [], cuerpo = [];
+  let parte = null, titulo = 'Capítulo ' + numero, narrador = null, lugares = [], cuerpo = [];
   let i = 0;
   while (i < bloques.length && /^#{1,2} /.test(bloques[i])) {
     if (bloques[i].startsWith('## ')) titulo = bloques[i].slice(3).trim();
     else parte = bloques[i].slice(2).trim();
     i++;
   }
-  // Líneas cortas en cursiva justo debajo del título (lugar, hora, quién narra)
-  while (i < bloques.length && lugar.length < 3 && /^\*[^*].*\*$/.test(bloques[i]) && bloques[i].length < 90) {
-    lugar.push(bloques[i].slice(1, -1)); i++;
+  // Líneas en cursiva bajo el título: quién narra y lugar/hora
+  while (i < bloques.length && /^\*[^*].*\*$/.test(bloques[i]) && bloques[i].length < 90) {
+    const t = bloques[i].slice(1, -1).trim();
+    if (NARRADORES.test(t) && !narrador) narrador = t;
+    else if (ES_LUGAR.test(t)) lugares.push(t);
+    else break;
+    i++;
   }
+  // Cuerpo, con los mensajes agrupados en conversaciones
+  let grupo = null, juegoPendiente = false, ultimoTipo = null, escenaAbierta = false, anteriorNarrador = false;
+  const abrirEscena = (pov) => {
+    if (escenaAbierta) cuerpo.push('</div>');
+    cuerpo.push(`<div class="escena" data-pov="${pov}">`); escenaAbierta = true;
+  };
+  const cerrar = () => {
+    if (!grupo) return;
+    cuerpo.push(htmlChat(grupo, grupo.tipo === 'juego' && ultimoTipo !== 'juego'));
+    ultimoTipo = grupo.tipo; grupo = null;
+  };
   for (; i < bloques.length; i++) {
     const b = bloques[i];
-    if (/^(-{3,}|\*{3,}|(\* ){2,}\*)$/.test(b)) cuerpo.push('<p class="ruptura">* * *</p>');
-    else if (/^\*\*[^*]{1,30}:\*\*/.test(b)) cuerpo.push('<p class="msg">' + enLinea(b) + '</p>');
+    const msg = b.match(/^\*\*([^*]{1,30}):\*\*\s*(.*)$/);
+    if (b === '[juego]') { cerrar(); juegoPendiente = true; continue; }
+    if (msg) {
+      if (!grupo) { grupo = { tipo: juegoPendiente ? 'juego' : 'movil', msgs: [] }; juegoPendiente = false; }
+      grupo.msgs.push({ quien: msg[1].trim(), texto: msg[2] });
+      continue;
+    }
+      cerrar(); juegoPendiente = false;
+    const cursiva = /^\*[^*].*\*$/.test(b) && b.length < 90 ? b.slice(1, -1).trim() : null;
+    if (/^(-{3,}|\*{3,}|(\* ){2,}\*)$/.test(b)) { cuerpo.push('<p class="ruptura">* * *</p>'); ultimoTipo = null; anteriorNarrador = false; }
+    else if (cursiva && NARRADORES.test(cursiva)) {
+      // Cambio de narrador dentro del capítulo
+      abrirEscena(calcularPov(cursiva, []));
+      cuerpo.push(`<p class="narrador-escena">${escapar(cursiva)}</p>`);
+      anteriorNarrador = true; continue;
+    }
+    else if (cursiva && ES_LUGAR.test(cursiva)) {
+      // Nueva escena con lugar y hora
+      if (!anteriorNarrador) abrirEscena(calcularPov(null, [cursiva]));
+      cuerpo.push('<p class="lugar-escena">' + enLinea(cursiva) + '</p>');
+    }
     else cuerpo.push('<p>' + enLinea(b) + '</p>');
+    anteriorNarrador = false;
   }
+  cerrar();
+  if (escenaAbierta) cuerpo.push('</div>');
   // Letra capital en el primer párrafo, si empieza por letra
-  const primero = cuerpo.findIndex(p => p.startsWith('<p>'));
-  if (primero === 0) {
+  if (cuerpo[0] && cuerpo[0].startsWith('<p>') && cuerpo[0].length > 160) {
     cuerpo[0] = cuerpo[0].replace(/^<p>([A-Za-zÁÉÍÓÚÑÜáéíóúñü¿¡])/, '<p class="sin-sangria"><span class="capital">$1</span>');
   }
-  return { numero, parte, titulo, lugar, cuerpo: cuerpo.join('') };
+  const pov = calcularPov(narrador, lugares);
+  const sitio = lugares.length ? calcularPov(null, lugares) : pov;   // el dibujo va por el lugar
+  return { numero, parte, titulo, narrador, lugar: lugares, pov, sitio, cuerpo: cuerpo.join('') };
 }
 
 async function pedir(n) {
@@ -129,8 +200,8 @@ function pintarIndice() {
     if (c.numero <= visto && i !== idx) b.classList.add('leido');
     if (i === idx && cargar('pos', null)) b.classList.add('actual');
     const nombre = c.titulo.replace(/^Cap[íi]tulo\s+\d+\s*/i, '') || c.titulo;
-    b.innerHTML = `<span class="n">${c.numero}</span><span class="t">${escapar(nombre === c.titulo ? c.titulo : nombre)}`
-      + (c.lugar[0] ? `<span class="l">${enLinea(c.lugar.join(' · '))}</span>` : '') + '</span>'
+    b.innerHTML = `<span class="punto" data-pov="${c.pov}"></span><span class="n">${c.numero}</span><span class="t">${escapar(nombre === c.titulo ? c.titulo : nombre)}`
+      + ((c.narrador || c.lugar[0]) ? `<span class="l">${enLinea([c.narrador, ...c.lugar].filter(Boolean).join(' · '))}</span>` : '') + '</span>'
       + (c.numero > visto && visto > 0 ? '<span class="marca">nuevo</span>' : '');
     b.onclick = () => { idx = i; guardar('pos', { n: c.numero, frac: 0 }); ir('#leer'); };
     li.appendChild(b); ol.appendChild(li);
@@ -142,6 +213,15 @@ function pintarIndice() {
 /* ---------- Maquetación en páginas ---------- */
 const tira = $('#tira'), marco = $('#marco');
 
+const ICONOS = {
+  // Boston: rascacielos y faro
+  boston: '<svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 23h44" stroke="currentColor" stroke-width="1.2" fill="none"/><rect x="5" y="13" width="5" height="10"/><rect x="11" y="7" width="5" height="16"/><path d="M13.5 7V2" stroke="currentColor" stroke-width="1"/><path d="M18 23V5l5-2v20z"/><rect x="24" y="11" width="5" height="12"/><rect x="30" y="16" width="4" height="7"/><path d="M38 23l1.2-11h2.6L43 23z"/><rect x="38.6" y="9.5" width="3.8" height="2.5"/><circle cx="40.5" cy="8" r="1.1"/></svg>',
+  // Roma: cúpula y pino
+  roma: '<svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 23h44" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M9 23V15h18v8z"/><path d="M12 15v-3h12v3z"/><path d="M12.5 12a5.5 6.5 0 0 1 11 0z"/><rect x="17.2" y="3.5" width="1.6" height="2.5"/><path d="M18 3.5V1" stroke="currentColor" stroke-width=".9"/><path d="M36 23l1-8" stroke="currentColor" stroke-width="1.3"/><ellipse cx="37" cy="13.5" rx="7" ry="2.6"/></svg>',
+  // De viaje: avión
+  viaje: '<svg viewBox="0 0 48 24" aria-hidden="true"><path d="M4 21c10-1 22-6 34-14" stroke="currentColor" stroke-width="1" stroke-dasharray="2 2.5" fill="none"/><path d="M33 9.5l9-5.5c1.3-.8 2.6.6 1.6 1.7l-6.3 6.9 1.2 6-1.6.8-3-5-4.5 3.2.2 2.4-1.2.6-1.4-3.2-3.1-1.6.6-1.2 2.4.3 3.8-4z"/></svg>'
+};
+
 function htmlCapitulo(c, esUltimo) {
   let h = '';
   if (c.parte) {
@@ -149,8 +229,10 @@ function htmlCapitulo(c, esUltimo) {
   }
   const m = c.titulo.match(/^Cap[íi]tulo\s+(\d+)\s*(.*)$/i);
   h += '<header class="cabecera">'
+    + `<div class="icono-pov">${ICONOS[c.sitio]}</div>`
     + (m ? `<div class="etiqueta">Capítulo</div><div class="numero">${m[1]}</div>`
          : `<div class="numero">${escapar(c.titulo)}</div>`)
+    + (c.narrador ? `<div class="narrador">${escapar(c.narrador)}</div>` : '')
     + c.lugar.map(l => `<div class="lugar">${enLinea(l)}</div>`).join('')
     + '</header>';
   h += c.cuerpo;
@@ -188,6 +270,7 @@ function abrir(i, donde) {
   idx = Math.max(0, Math.min(caps.length - 1, i));
   const c = caps[idx];
   maquetar();
+  tira.dataset.pov = c.pov;
   tira.innerHTML = htmlCapitulo(c, idx === caps.length - 1);
   const ultimo = tira.lastElementChild;
   const fin = document.createElement('span'); fin.id = 'fin';

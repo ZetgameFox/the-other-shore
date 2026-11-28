@@ -29,4 +29,8 @@ Son texto normal, en el mismo formato que el manuscrito:
 - `*Boston, 17:12 · Roma, 23:12*`: las líneas en cursiva justo debajo del título salen como cabecera del capítulo
 - `*cursiva*` y `**negrita**`
 - `---`: salto de escena
-- `**Giulia:** *mensaje*`: se muestra como un mensaje de chat
+- `**Giulia:** *mensaje*`: se muestra como un mensaje de móvil (burbujas; los de `**Yo:**` salen a la derecha)
+- `[juego]` en una línea sola, justo antes de unos mensajes: esos mensajes salen como el chat del videojuego
+- `*Owen*` o `*Giulia*` en una línea sola: cambio de narrador (cambia el color de la escena)
+
+El color y el dibujo de cada capítulo salen solos: azul y rascacielos para Boston, terracota y cúpula para Roma, dorado y avión cuando están de viaje.

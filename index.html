@@ -8,13 +8,79 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=3">
+<link rel="stylesheet" href="estilo.css?v=7">
 </head>
 <body class="tema-papel">
 
 <!-- PORTADA -->
 <section id="portada" class="pantalla activa">
   <div class="portada-interior">
+    <svg class="ilustracion" viewBox="0 0 320 190" role="img" aria-label="Boston y Roma, una a cada orilla del mar">
+      <defs>
+        <linearGradient id="g-cielo" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" style="stop-color:var(--cielo1)"/><stop offset="1" style="stop-color:var(--cielo2)"/>
+        </linearGradient>
+        <linearGradient id="g-mar" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" style="stop-color:var(--mar1)"/><stop offset="1" style="stop-color:var(--mar2)"/>
+        </linearGradient>
+        <radialGradient id="g-halo"><stop offset="0" style="stop-color:var(--luna)" stop-opacity=".9"/><stop offset="1" style="stop-color:var(--luna)" stop-opacity="0"/></radialGradient>
+        <radialGradient id="g-luz"><stop offset="0" style="stop-color:var(--luz)"/><stop offset="1" style="stop-color:var(--luz)" stop-opacity="0"/></radialGradient>
+        <linearGradient id="g-borde" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".12" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="g-abajo" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".14" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <mask id="m-fundido"><rect width="320" height="190" fill="url(#g-borde)"/></mask>
+        <mask id="m-abajo"><rect width="320" height="190" fill="url(#g-abajo)"/></mask>
+      </defs>
+      <g mask="url(#m-fundido)"><g mask="url(#m-abajo)">
+        <rect width="320" height="131" fill="url(#g-cielo)"/>
+        <rect y="130" width="320" height="60" fill="url(#g-mar)"/>
+        <!-- luna -->
+        <circle cx="160" cy="62" r="34" fill="url(#g-halo)" opacity=".7"/>
+        <circle cx="160" cy="62" r="12.5" style="fill:var(--luna)"/>
+        <!-- reflejo de la luna -->
+        <g style="stroke:var(--luna)" stroke-linecap="round" opacity=".75">
+          <path d="M150 138h20" stroke-width="1.6"/><path d="M153 145h14" stroke-width="1.4"/>
+          <path d="M147 152h11M162 152h10" stroke-width="1.2"/><path d="M155 160h10" stroke-width="1"/><path d="M158 168h5" stroke-width=".9"/>
+        </g>
+        <!-- olas -->
+        <g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".8" stroke-linecap="round">
+          <path d="M40 146q6-2 12 0t12 0"/><path d="M92 158q6-2 12 0t12 0"/><path d="M206 150q6-2 12 0t12 0"/><path d="M250 164q6-2 12 0t12 0"/><path d="M20 170q6-2 12 0t12 0"/>
+        </g>
+        <!-- el hilo que une las dos orillas -->
+        <path class="il-arco" d="M110 104 Q 196 22 285 112" fill="none" style="stroke:var(--luz)" stroke-width="1.1" stroke-linecap="round" opacity=".75"/>
+        <!-- Boston -->
+        <g style="fill:var(--c-boston)">
+          <path d="M0 131h121q5 1 7 4H0z"/>
+          <rect x="6" y="99" width="13" height="32"/><rect x="21" y="81" width="10" height="50"/>
+          <path d="M25.5 81V66h1v15z"/><rect x="33" y="104" width="11" height="27"/>
+          <path d="M46 131V73l11-6v64z"/><rect x="59" y="91" width="12" height="40"/>
+          <rect x="73" y="106" width="9" height="25"/><rect x="84" y="114" width="7" height="17"/><rect x="92" y="117" width="8" height="14"/>
+          <path d="M105 131l2.2-22h5.6l2.2 22z"/><rect x="106" y="104.5" width="8" height="4.5"/><path d="M107 104.5l3-3 3 3z"/>
+        </g>
+        <g style="fill:var(--c-boston)" opacity=".22"><path d="M6 131h13v8H6zM21 131h10v12H21zM46 131h11v10H46zM59 131h12v7H59z"/></g>
+        <circle class="il-luz" cx="110" cy="106" r="9" fill="url(#g-luz)"/>
+        <circle cx="110" cy="106.6" r="1.6" style="fill:var(--luz)"/>
+        <!-- Roma -->
+        <g style="fill:var(--c-roma)">
+          <path d="M192 135q2-3 8-4h120v4z"/>
+          <path d="M205.5 131l1.6-17h1.4l-1 17z"/><ellipse cx="208" cy="113" rx="12" ry="4.2"/><ellipse cx="203" cy="115.5" rx="6" ry="2.4"/>
+          <path d="M222 131v-21q20-4 40 0v21z"/>
+          <path d="M268 131v-18h34v18z"/><path d="M273 113v-7h24v7z"/><path d="M274 106a11 13 0 0 1 22 0z"/>
+          <rect x="283.4" y="87.5" width="3.2" height="5.5"/><path d="M284.5 87.5v-4h1v4z"/>
+          <path d="M309 131l-.6-15h1.2l.6 15z"/><ellipse cx="310" cy="114.5" rx="10" ry="3.6"/>
+        </g>
+        <g style="fill:var(--cielo2)" opacity=".55">
+          <path d="M226 128v-5a2 2 0 0 1 4 0v5zM233 128v-5a2 2 0 0 1 4 0v5zM240 128v-5a2 2 0 0 1 4 0v5zM247 128v-5a2 2 0 0 1 4 0v5zM254 128v-5a2 2 0 0 1 4 0v5z"/>
+          <path d="M226 119v-4a2 2 0 0 1 4 0v4zM233 119v-4a2 2 0 0 1 4 0v4zM240 119v-4a2 2 0 0 1 4 0v4zM247 119v-4a2 2 0 0 1 4 0v4zM254 119v-4a2 2 0 0 1 4 0v4z"/>
+        </g>
+        <g style="fill:var(--c-roma)" opacity=".22"><path d="M222 135h40v9h-40zM268 135h34v11h-34z"/></g>
+        <circle class="il-luz r" cx="285" cy="112" r="9" fill="url(#g-luz)"/>
+        <circle cx="285" cy="112.5" r="1.6" style="fill:var(--luz)"/>
+      </g></g>
+    </svg>
     <p class="portada-ciudades">Boston <span>·</span> Roma</p>
     <h1 id="titulo-libro">The Other Shore</h1>
     <p class="portada-sub" id="subtitulo-libro"></p>
@@ -77,6 +143,6 @@
 
 <div id="cortina"></div>
 
-<script src="lector.js?v=3"></script>
+<script src="lector.js?v=6"></script>
 </body>
 </html>
